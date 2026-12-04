@@ -41,10 +41,10 @@
   "devDependencies": {
     "@straw-hat/tsconfig": "workspace:*",
     "@testing-library/react-hooks": "^8.0.1",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "react": "^19.3.1",
     "react-test-renderer": "^19.3.1",
     "typescript": "7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }

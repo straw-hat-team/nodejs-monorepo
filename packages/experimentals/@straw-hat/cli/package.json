@@ -53,7 +53,7 @@
   "devDependencies": {
     "@oclif/dev-cli": "1.26.10",
     "@straw-hat/tsconfig": "workspace:*",
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.11"
   },
   "oclif": {
     "commands": "./dist/commands",
