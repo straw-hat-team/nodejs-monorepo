@@ -43,7 +43,7 @@
     "prettier-plugin-tailwindcss": "^0.8.1"
   },
   "devDependencies": {
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "typescript": "7.0.2"
   }
 }
